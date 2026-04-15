@@ -1,0 +1,1 @@
+This is a basic Streamlit app that displays sales data and allows filtering by category.
